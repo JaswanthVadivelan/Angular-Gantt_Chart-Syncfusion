@@ -1,0 +1,32 @@
+[
+  {
+    "TaskID": 1,
+    "TaskName": "Project Planning",
+    "StartDate": "2026-02-01T00:00:00",
+    "Duration": 5,
+    "Progress": 80,
+    "subtasks": [
+      {
+        "TaskID": 2,
+        "TaskName": "Requirement Gathering",
+        "StartDate": "2026-02-06T00:00:00",
+        "Duration": 4,
+        "Progress": 60
+      },
+      {
+        "TaskID": 3,
+        "TaskName": "Feasibility Study",
+        "StartDate": "2026-02-11T00:00:00",
+        "Duration": 3,
+        "Progress": 90
+      }
+    ]
+  },
+  {
+    "TaskID": 4,
+    "TaskName": "Development Phase",
+    "StartDate": "2026-02-15T00:00:00",
+    "Duration": 6,
+    "Progress": 40
+  }
+]

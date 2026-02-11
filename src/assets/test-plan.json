@@ -1,0 +1,159 @@
+{
+  "id": 101,
+  "plan_number": "TEST-PLAN-001",
+  "status": "IN_PROGRESS",
+
+  "tasks": [
+
+    {
+      "id": 3001,
+      "job_details": {
+        "job_order_number": "JO-TEST-001",
+        "priority_label": "High"
+      },
+
+      "schedule_status": {
+        "scheduled_start_time": "2026-03-01T08:00:00Z",
+        "scheduled_end_time": "2026-03-05T08:00:00Z"
+      },
+
+      "operation_metrics": {
+        "completion_percentage": 45
+      },
+
+      "operations": [
+
+        {
+          "id": 9001,
+          "operation_type": "Cutting",
+          "machine_name": "Bandsaw-2",
+          "sequence_number": 10,
+          "scheduled_start_time": "2026-03-01T08:00:00Z",
+          "scheduled_end_time": "2026-03-01T12:00:00Z",
+          "progress": 100
+        },
+
+        {
+          "id": 9002,
+          "operation_type": "Turning",
+          "machine_name": "CNC-Turn-5",
+          "sequence_number": 20,
+          "scheduled_start_time": "2026-03-01T13:00:00Z",
+          "scheduled_end_time": "2026-03-02T06:00:00Z",
+          "progress": 70
+        },
+
+        {
+          "id": 9003,
+          "operation_type": "Grinding",
+          "machine_name": "Grinder-3",
+          "sequence_number": 30,
+          "scheduled_start_time": "2026-03-02T08:00:00Z",
+          "scheduled_end_time": "2026-03-03T10:00:00Z",
+          "progress": 0
+        }
+      ]
+    },
+
+    {
+      "id": 3002,
+      "job_details": {
+        "job_order_number": "JO-TEST-002",
+        "priority_label": "Medium"
+      },
+
+      "schedule_status": {
+        "scheduled_start_time": "2026-03-02T08:00:00Z",
+        "scheduled_end_time": "2026-03-06T08:00:00Z"
+      },
+
+      "operation_metrics": {
+        "completion_percentage": 10
+      },
+
+      "operations": [
+
+        {
+          "id": 9010,
+          "operation_type": "Cutting",
+          "machine_name": "Laser-Cut-1",
+          "sequence_number": 10,
+          "scheduled_start_time": "2026-03-02T08:00:00Z",
+          "scheduled_end_time": "2026-03-02T14:00:00Z",
+          "progress": 50
+        },
+
+        {
+          "id": 9011,
+          "operation_type": "Drilling",
+          "machine_name": "Drill-Press-2",
+          "sequence_number": 20,
+          "scheduled_start_time": "2026-03-02T15:00:00Z",
+          "scheduled_end_time": "2026-03-03T10:00:00Z",
+          "progress": 0
+        },
+
+        {
+          "id": 9012,
+          "operation_type": "Assembly",
+          "machine_name": "Assembly-Line-1",
+          "sequence_number": 30,
+          "scheduled_start_time": "2026-03-03T12:00:00Z",
+          "scheduled_end_time": "2026-03-04T18:00:00Z",
+          "progress": 0
+        }
+      ]
+    },
+
+    {
+      "id": 3003,
+      "job_details": {
+        "job_order_number": "JO-TEST-003",
+        "priority_label": "Low"
+      },
+
+      "schedule_status": {
+        "scheduled_start_time": "2026-03-01T10:00:00Z",
+        "scheduled_end_time": "2026-03-04T10:00:00Z"
+      },
+
+      "operation_metrics": {
+        "completion_percentage": 80
+      },
+
+      "operations": [
+
+        {
+          "id": 9020,
+          "operation_type": "Milling",
+          "machine_name": "CNC-Mill-2",
+          "sequence_number": 10,
+          "scheduled_start_time": "2026-03-01T10:00:00Z",
+          "scheduled_end_time": "2026-03-01T20:00:00Z",
+          "progress": 100
+        },
+
+        {
+          "id": 9021,
+          "operation_type": "Inspection",
+          "machine_name": "QC-Station-1",
+          "sequence_number": 20,
+          "scheduled_start_time": "2026-03-02T08:00:00Z",
+          "scheduled_end_time": "2026-03-03T12:00:00Z",
+          "progress": 60
+        },
+
+        {
+          "id": 9022,
+          "operation_type": "Packaging",
+          "machine_name": "Pack-Line-2",
+          "sequence_number": 30,
+          "scheduled_start_time": "2026-03-03T13:00:00Z",
+          "scheduled_end_time": "2026-03-04T10:00:00Z",
+          "progress": 0
+        }
+      ]
+    }
+
+  ]
+}

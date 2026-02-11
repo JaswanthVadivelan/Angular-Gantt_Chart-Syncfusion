@@ -1,1 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+.e-gantt {
+  font-size: 14px;
+}
+
+.e-gantt .e-headercell {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.e-gantt .e-rowcell {
+  font-size: 14px;
+}
+
+.e-gantt .e-task-label {
+  font-weight: bold;
+  color: white;
+}
